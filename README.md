@@ -303,6 +303,7 @@ My profile: https://leetcode.com/u/binary_wizardry/
 | 3838. | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Easy | [Python](Easy/Weighted%20Word%20Mapping.py) |
 | 3870. | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Easy | [Python](Easy/Count%20Commas%20in%20Range.py) |
 | 3875. | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Easy | [Python](Easy/Construct%20Uniform%20Parity%20Array%20I.py) |
+| 3884. | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [Python](Easy/First%20Matching%20Character%20From%20Both%20Ends.py) |
 | 3903. | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | Easy | [Python](Easy/Smallest%20Stable%20Index%20I.py) |
 | 3904. | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | Medium | [Python](Medium/Smallest%20Stable%20Index%20II.py) |
 | 3963. | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | Easy | [Python](Easy/Create%20Grid%20With%20Exactly%20One%20Path.py) |
