@@ -1,5 +1,5 @@
 ![Language](https://img.shields.io/badge/language-Python-blue.svg)&nbsp;
-![Problems Solved](https://img.shields.io/badge/problems%20solved-299-green)&nbsp;
+![Problems Solved](https://img.shields.io/badge/problems%20solved-300-green)&nbsp;
 
 [<img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo"/>](https://leetcode.com/) LeetCode is an online platform for coding interview preparation. The platform provides coding and algorithmic problems intended for users to practice coding. LeetCode has gained popularity among job seekers in the software industry and coding enthusiasts as a resource for technical interviews and coding competitions.
 
@@ -119,6 +119,7 @@ My profile: https://leetcode.com/u/binary_wizardry/
 | 1800. | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | Easy | [Python](Easy/Maximum%20Ascending%20Subarray%20Sum.py) |
 | 1807. | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | Medium | [Python](Medium/Evaluate%20the%20Bracket%20Pairs%20of%20a%20String.py) |
 | 1833. | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Medium | [Python](Medium/Maximum%20Ice%20Cream%20Bars.py) |
+| 1844. | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [Python](Easy/Replace%20All%20Digits%20with%20Characters.py) |
 | 1848. | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | Easy | [Python](Easy/Minimum%20Distance%20to%20the%20Target%20Element.py) |
 | 1855. | [Maximum Distance Between a Pair of Values](https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/) | Medium | [Python](Medium/Maximum%20Distance%20Between%20a%20Pair%20of%20Values.py) |
 | 1861. | [Rotating the Box](https://leetcode.com/problems/rotating-the-box/) | Medium | [Python](Medium/Rotating%20the%20Box.py) |
