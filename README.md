@@ -279,7 +279,7 @@ My profile: https://leetcode.com/u/binary_wizardry/
 | 3517. | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | Medium | [Python](Medium/Smallest%20Palindromic%20Rearrangement%20I.py) |
 | 3531. | [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings/) | Medium | [Python](Medium/Count%20Covered%20Buildings.py) |
 | 3541. | [Find Most Frequent Vowel and Consonant](https://leetcode.com/problems/find-most-frequent-vowel-and-consonant/) | Easy | [Python](Easy/Find%20Most%20Frequent%20Vowel%20and%20Consonant.py) |
-| 3545. | [Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Python](Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters.py) |
+| 3545. | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Python](Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters.py) |
 | 3546. | [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i/) | Medium | [Python](Medium/Equal%20Sum%20Grid%20Partition%20I.py) |
 | 3550. | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Easy | [Python](Easy/Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index.py) |
 | 3561. | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | [Python](Medium/Resulting%20String%20After%20Adjacent%20Removals.py) |
