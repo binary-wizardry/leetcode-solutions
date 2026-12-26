@@ -1,5 +1,5 @@
 ![Language](https://img.shields.io/badge/language-Python-blue.svg)&nbsp;
-![Problems Solved](https://img.shields.io/badge/problems%20solved-304-green)&nbsp;
+![Problems Solved](https://img.shields.io/badge/problems%20solved-305-green)&nbsp;
 
 [<img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo"/>](https://leetcode.com/) LeetCode is an online platform for coding interview preparation. The platform provides coding and algorithmic problems intended for users to practice coding. LeetCode has gained popularity among job seekers in the software industry and coding enthusiasts as a resource for technical interviews and coding competitions.
 
@@ -310,6 +310,7 @@ My profile: https://leetcode.com/u/binary_wizardry/
 | 3783. | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | Easy | [Python](Easy/Mirror%20Distance%20of%20an%20Integer.py) |
 | 3789. | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | [Python](Medium/Minimum%20Cost%20to%20Acquire%20Required%20Items.py) |
 | 3838. | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Easy | [Python](Easy/Weighted%20Word%20Mapping.py) |
+| 3842. | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [Python](Easy/Toggle%20Light%20Bulbs.py) |
 | 3870. | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Easy | [Python](Easy/Count%20Commas%20in%20Range.py) |
 | 3875. | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Easy | [Python](Easy/Construct%20Uniform%20Parity%20Array%20I.py) |
 | 3884. | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [Python](Easy/First%20Matching%20Character%20From%20Both%20Ends.py) |
