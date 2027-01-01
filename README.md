@@ -1,5 +1,5 @@
 ![Language](https://img.shields.io/badge/language-Python-blue.svg)&nbsp;
-![Problems Solved](https://img.shields.io/badge/problems%20solved-306-green)&nbsp;
+![Problems Solved](https://img.shields.io/badge/problems%20solved-307-green)&nbsp;
 
 [<img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo"/>](https://leetcode.com/) LeetCode is an online platform for coding interview preparation. The platform provides coding and algorithmic problems intended for users to practice coding. LeetCode has gained popularity among job seekers in the software industry and coding enthusiasts as a resource for technical interviews and coding competitions.
 
@@ -31,6 +31,7 @@ My profile: https://leetcode.com/u/binary_wizardry/
 | 165. | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | Medium | [Python](Medium/Compare%20Version%20Numbers.py) |
 | 190. | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | [Python](Easy/Reverse%20Bits.py) |
 | 231. | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | [Python](Easy/Power%20of%20Two.py) |
+| 278. | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | [Python](Easy/First%20Bad%20Version.py) |
 | 301. | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | [Python](Hard/Remove%20Invalid%20Parentheses.py) |
 | 319. | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Python](Medium/Bulb%20Switcher.py) |
 | 326. | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | [Python](Easy/Power%20of%20Three.py) |
